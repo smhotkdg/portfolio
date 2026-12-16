@@ -637,6 +637,7 @@ fs.cpSync(path.join(ROOT, "src", "styles.css"), path.join(OUT, "styles.css"));
 fs.cpSync(path.join(ROOT, "src", "main.js"), path.join(OUT, "main.js"));
 fs.cpSync(path.join(ROOT, "assets"), path.join(OUT, "assets"), { recursive: true });
 fs.writeFileSync(path.join(OUT, ".nojekyll"), "");
+fs.writeFileSync(path.join(OUT, "google6537efc47462bdab.html"), "google-site-verification: google6537efc47462bdab.html");
 
 // 빠진 파일 점검
 const missing = [];
